@@ -209,7 +209,7 @@
       <button type="submit">Enviar mensaje</button>
     </form>
     <p style="text-align:center; margin-top:15px;">
-      📞 WhatsApp: <a href="https://wa.me/52 2227159099" target="_blank" rel="noopener noreferrer">+52 1 234 567 890</a><br />
+      📞 WhatsApp: <a href="https://wa.me/522227159099" target="_blank" rel="noopener noreferrer">+52 1 234 567 890</a><br />
       📧 Email: <a href="mailto:contacto@eshamex.com">contacto@eshamex.com</a>
     </p>
   </section>
